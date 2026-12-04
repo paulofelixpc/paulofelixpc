@@ -1,19 +1,6 @@
 <div align="center">
   <h1>Opa! Beleza? Eu sou o Paulo César! 👋</h1>
   <p>Desenvolvedor Web, criador de SaaS e entusiasta de automações.</p>
-
-  <a href="https://linkedin.com/in/paulofelixpc" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/paulofelix.sousa">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.tiktok.com/@paulofelix.sousa">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
-  <a href="https://youtube.com/@ideiasemrede">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
 </div>
 
 <br>
