@@ -5,9 +5,6 @@
   <a href="https://linkedin.com/in/paulofelixpc" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:ola@paulocesardesousa.com.br">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
   <a href="https://paulocesardesousa.com.br" target="_blank">
     <img src="https://img.shields.io/badge/Site-111827?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site Pessoal" />
   </a>
